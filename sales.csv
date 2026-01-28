@@ -1,0 +1,16 @@
+order_id,order_date,customer_id,region,product_category,quantity,unit_price
+1,2023-01-05,C101,East,Electronics,2,1200
+2,2023-01-07,C102,West,Clothing,5,40
+3,2023-01-10,C101,East,Electronics,1,1200
+4,2023-02-02,C103,North,Furniture,1,850
+5,2023-02-05,C104,South,Clothing,3,45
+6,2023-02-20,C105,West,Electronics,2,1100
+7,2023-03-03,C102,West,Furniture,1,900
+8,2023-03-15,C106,East,Clothing,4,50
+9,2023-03-18,C101,East,Furniture,1,950
+10,2023-04-01,C107,South,Electronics,3,1150
+11,2023-04-05,C104,South,Furniture,2,880
+12,2023-04-12,C108,North,Clothing,6,35
+13,2023-05-02,C109,West,Electronics,1,1250
+14,2023-05-08,C102,West,Clothing,2,45
+15,2023-05-15,C110,East,Electronics,2,1180
